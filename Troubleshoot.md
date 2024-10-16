@@ -1,1 +1,0 @@
-Common Problems and their solutions:
