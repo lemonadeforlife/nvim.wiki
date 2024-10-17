@@ -20,7 +20,7 @@ Head Over to [MSYS2](https://www.msys2.org) & download the installer.
 
 It will launch **MSYS2 UCRT64**. Now Run the following command:
 ```bash
-pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-x86_64-clang-tools-extra
+pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-clang-tools-extra
 ```
 Now add `DRIVE:\path\to\ucrt64\bin` path to your environment Path on User Variable
 
