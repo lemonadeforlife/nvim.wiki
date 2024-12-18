@@ -1,4 +1,4 @@
-# C/C++ Guides for Linux/WSL([Ubuntu](https://ubuntu.com/)):
+# C/C++ Guides for Linux/WSL (Ubuntu):
 ```bash
 sudo apt update
 sudo apt install build-essential
