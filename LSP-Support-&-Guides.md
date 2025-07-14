@@ -15,6 +15,13 @@ let's say it's gcc-12. Then install that:
 sudo apt install gcc-12
 ```
 
+# C/C++ Guides for Fedora
+```bash
+sudo dnf update
+sudo dnf install gcc gcc-c++ make
+sudo dnf install clang clang-tools-extra
+```
+
 # C/C++ Guides for Windows (Native Support)
 Head Over to [MSYS2](https://www.msys2.org) & download the installer. 
 
